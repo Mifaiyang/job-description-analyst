@@ -1,0 +1,4 @@
+interface:
+  display_name: "岗位 JD 分析师"
+  short_description: "从业务结果、利益相关者与证据迁移深拆岗位 JD"
+  default_prompt: "Use $job-description-analyst to 深拆这份岗位 JD，并严格区分 JD 明示、官方事实、业务推断、用户事实和待验证信息。"

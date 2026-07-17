@@ -2,7 +2,7 @@
 
 ## 研究对象
 
-- 账号：Meritto 美途
+- 账号：匿名化公开内容样本
 - 原始页面：https://www.douyin.com/user/MS4wLjABAAAAWg3S4VsPvUkwAX4NeKTTtPeG8w3rob_FI5J6ZJERvFo
 - 采集日期：2026-07-16
 - 覆盖范围：账号当时可见的 73 条公开视频
